@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ira Oblefias Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sauce&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="assets/logo.png" alt="Logo" class="logo fade-up delay-1">
+
+      <h1 class="fade-up delay-2">
+        Hello, I am 
+        <span class="ira-container">
+          Ira
+          <svg class="oval" viewBox="0 0 120 60">
+            <ellipse cx="60" cy="30" rx="60" ry="30" />
+          </svg>
+        </span>!
+      </h1>
+
+    <p class="fade-up delay-3">I believe brevity is key. My digital designs are all about <em>adjective</em> and <em>adjective</em>.</p>
+    <a href="#contact" class="hire-me fade-up delay-4">Contact</a>
+  </section>
+
+  <!-- Portfolio Banner -->
+  <section class="portfolio-banner">
+    <h2 class="neon-text">My Portfolio</h2>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <div class="about-text">
+      <h2><i>About</i><br> <i>Ira Oblefias</i></h2>
+      <p>Recent uni grad. I am passionate about brand design, illustration, and pride design. 
+      My goal is to make my mark in digital media and tech spaces. I would love to work with people 
+      and companies who will give me an opportunity to flex my sleek and polished style. Reach out 
+      if you think we can create impactful visual art together.</p>
+    </div>
+    <div class="about-img">
+      <img src="assets/profile.png" alt="Ira Oblefias">
+    </div>
+  </section>
+
+  <!-- Gentle Monster -->
+  <section class="gentle-monster">
+    <img src="assets/gentle-monster.png" alt="Gentle Monster">
+  </section>
+
+  <!-- Project Gallery Title (Title + 1 image) -->
+  <section class="projects-title">
+    <div class="projects-title-content">
+      <h2>Project Gallery</h2>
+      <p>Here are some of the arts I worked on</p>
+      <img src="assets/project1.png" alt="Project 1">
+    </div>
+  </section>
+
+  <!-- Project Gallery Part 1 (2 images) -->
+  <section class="projects-two">
+    <img src="assets/project2.png" alt="Project 2">
+    <img src="assets/project3.png" alt="Project 3">
+  </section>
+
+  <!-- Project Gallery Part 2 (6 images) -->
+  <section class="projects-six">
+    <img src="assets/project4.png" alt="Project 4">
+    <img src="assets/project5.png" alt="Project 5">
+    <img src="assets/project6.png" alt="Project 6">
+    <img src="assets/project7.png" alt="Project 7">
+    <img src="assets/project8.png" alt="Project 8">
+    <img src="assets/project9.png" alt="Project 9">
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="contact-left">
+      <h2>
+        Reach out if you want to create impactful 
+        <span class="visual-art-container">visual art
+          <svg class="oval" viewBox="0 0 200 100">
+            <ellipse cx="100" cy="50" rx="100" ry="50"/>
+          </svg>
+        </span>
+        together.
+      </h2>
+      <p class="social-text">TO SEE MORE OF MY WORK, VISIT MY SOCIALS:</p>
+      <ul class="socials">
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="contact-right">
+      <p><strong>Phone</strong> (123) 456 7890</p>
+      <p><strong>Email</strong> hello@reallygreatsite.com</p>
+    </div>
+  </section>
+
+  <!-- JS for Animations -->
+  <script>
+    const faders = document.querySelectorAll('.fade-up');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target); // only animate once
+        }
+      });
+    }, { threshold: 0.2 });
+
+    faders.forEach(fader => observer.observe(fader));
+  </script>
+</body>
+</html>
